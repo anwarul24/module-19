@@ -2,6 +2,8 @@
 
 A responsive Student Management Dashboard built with **React**, **Vite**, **Redux Toolkit**, **React-Redux**, and **RTK Query**. All student records, CRUD operations, search/filter queries, pagination, modal confirmations, and API loading/error states are managed globally through Redux without prop drilling.
 
+![Logo](screenshots/home.png)
+
 ## Features
 
 - **Global Redux Store (`configureStore`)**: Centralized state management connected via `<Provider>` and inspected with Redux DevTools.
